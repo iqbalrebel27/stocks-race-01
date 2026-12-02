@@ -1,5 +1,9 @@
 # Dip Ladder + Efficiency-Ratio Gate — tokenized-stock trading bot
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/iqbalrebel27/stocks-race-01/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/iqbalrebel27/stocks-race-01/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 A bot for the make.fun competition "Race a tokenized stock trading bot
 live for 24 hours" (`stocks-race-24h-20261202-0400`). It trades four
 tokenized US stocks/ETFs (NVDAX, QQQX, SPYX, TSLAX) against USDC, one
@@ -64,3 +68,7 @@ trades), QQQX +$0.41 (2), TSLAX +$0.43 (6), SPYX $0.00 (0).
   per-asset caps) — the leaderboard's top entries cluster near $99, so
   most of the dev board's headroom is foresight, not a causal edge. This
   bot takes the small causal slice of it and leaves the rest alone.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
